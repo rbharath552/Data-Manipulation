@@ -13,6 +13,6 @@ export default route;
 
 //http://localhost:5000/api/user/create
 //http://localhost:5000/api/user/fetch
-//http://localhost:5000/api/user/gettingbyid
-//http://localhost:5000/api/user/deletedata
-//http://localhost:5000/api/user/updatedata
+//http://localhost:5000/api/user/gettingbyid/userid
+//http://localhost:5000/api/user/deletedata/userid
+//http://localhost:5000/api/user/updatedata/userid
